@@ -1,6 +1,6 @@
 module github.com/grantlucas/loom
 
-go 1.26.1
+go 1.27.5
 
 require (
 	github.com/atotto/clipboard v0.1.4 // indirect

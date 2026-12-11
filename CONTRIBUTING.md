@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- [Go](https://go.dev/dl/) 1.26.1 or later
+- [Go](https://go.dev/dl/) 1.27.5 or later
 - [golangci-lint](https://golangci-lint.run/welcome/install/) (for linting)
 
 ## Getting Started
